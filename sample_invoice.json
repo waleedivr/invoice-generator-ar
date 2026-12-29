@@ -1,0 +1,70 @@
+{
+  "invoice_number": "INV-2026-0142",
+  "issue_date": "2026-12-15",
+  "due_date": "2027-01-14",
+  "currency": "EGP",
+  "language": "both",
+  "vat_rate": 14,
+  "seller": {
+    "name_ar": "حلول النيل الرقمية",
+    "name_en": "Nile Digital Solutions",
+    "tagline_ar": "تحول رقمي وأمن معلومات · القاهرة، مصر",
+    "tagline_en": "Digital transformation & information security · Cairo, Egypt",
+    "address_ar": "١٢ شارع مصطفى النحاس، مدينة نصر، القاهرة",
+    "address_en": "12 Mostafa El-Nahas St., Nasr City, Cairo",
+    "tax_id": "512-884-190",
+    "phone": "+20 100 001 9101",
+    "email": "billing@niledigital.example"
+  },
+  "client": {
+    "name_ar": "مجموعة الدلتا للأغذية",
+    "name_en": "Delta Foods Group",
+    "address_ar": "طريق الإسماعيلية، الزقازيق، الشرقية",
+    "address_en": "Ismailia Road, Zagazig, Sharqia",
+    "tax_id": "221-470-663",
+    "email": "accounts@deltafoods.example"
+  },
+  "items": [
+    {
+      "description_ar": "ترخيص منصة ERP سنوي - ٢٥ مستخدم",
+      "description_en": "ERP platform licence, annual - 25 users",
+      "quantity": 1,
+      "unit_price": 48000
+    },
+    {
+      "description_ar": "تنفيذ وربط وحدات المخازن والمشتريات",
+      "description_en": "Warehouse and procurement modules implementation",
+      "quantity": 1,
+      "unit_price": 22500
+    },
+    {
+      "description_ar": "تدريب فريق المبيعات - ورشة عمل يومين",
+      "description_en": "Sales team training - two-day workshop",
+      "quantity": 2,
+      "unit_price": 9000,
+      "discount_pct": 10
+    },
+    {
+      "description_ar": "فحص أمني للتطبيقات وتقرير الثغرات",
+      "description_en": "Application security assessment and vulnerability report",
+      "quantity": 1,
+      "unit_price": 15000
+    },
+    {
+      "description_ar": "دعم فني ومتابعة شهرية",
+      "description_en": "Monthly support retainer",
+      "quantity": 3,
+      "unit_price": 3500
+    }
+  ],
+  "notes_ar": "الأسعار لا تشمل أي خدمات إضافية لم تُذكر في هذه الفاتورة.",
+  "notes_en": "Prices exclude any service not listed on this invoice.",
+  "payment_terms_ar": "السداد خلال ٣٠ يومًا من تاريخ الإصدار. يُرجى ذكر رقم الفاتورة في التحويل.",
+  "payment_terms_en": "Net 30 from the issue date. Please quote the invoice number on the transfer.",
+  "bank": {
+    "bank_name": "البنك الأهلي المصري / National Bank of Egypt",
+    "account_name": "Nile Digital Solutions",
+    "iban": "EG380003000012345678901234567",
+    "swift": "NBEGEGCX"
+  }
+}
